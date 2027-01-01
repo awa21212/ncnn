@@ -102,7 +102,6 @@ pnnx.Output             output      1 0 out
         }
         op->params["5"] = use_full ? 0 : 1;
 
-
         // avgpool_count_include_pad
         // with count_include_pad enabled ncnn always divides by the full kernel,
         // while torch divides by the number of real elements when ceil_mode has
